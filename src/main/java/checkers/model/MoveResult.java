@@ -4,7 +4,7 @@ public class MoveResult {
     private final boolean valid;
     private final String message;
 
-    public MoveResult(boolean valid, String message) {
+    private MoveResult(boolean valid, String message) {
         this.valid = valid;
         this.message = message;
     }
